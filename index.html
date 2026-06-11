@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Inglés Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles-container"></div>
+
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="start-section">
+            <h1>Test de Inglés</h1>
+            <p class="subtitle">Pon a prueba tu vocabulario y gramática. ¡Demuestra lo que sabes!</p>
+            <button id="start-btn" class="btn">Comenzar Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-section">
+            <div class="progress" id="progress">Pregunta 1 de 10</div>
+            <div id="questions-wrapper" class="questions-wrapper">
+                <!-- Dynamic questions will be rendered here -->
+            </div>
+            <button id="next-btn" class="btn" style="margin-top: 20px; display: none;">Siguiente</button>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-section">
+            <h1>Resultados</h1>
+            <div class="score" id="score">0 / 10</div>
+            <p class="message" id="message">¡Excelente!</p>
+            <button id="restart-btn" class="btn">Intentar de nuevo</button>
+        </div>
+    </div>
+
+    <!-- Load scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
